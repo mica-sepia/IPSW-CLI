@@ -1,0 +1,14 @@
+# IDE settings
+.idea/
+.vscode/
+
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded files & history logs
+*.ipsw
+*.ipsw.*
+history.json
