@@ -1,7 +1,7 @@
 # IPSW-CLI
 
 ### Overview:
-ISPW-CLI is a Python-Based command-line tool for searching, checking singed status, verifying integrity and downloading Apple firmware restore files (.ipsw) and Over-The-Air updates (.ota) easier.
+IPSW-CLI is a Python-Based command-line tool for searching, checking singed status, verifying integrity and downloading Apple firmware restore files (.ipsw) and Over-The-Air updates (.ota) easier.
 
 ---
 
